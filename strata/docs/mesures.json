@@ -1,0 +1,1392 @@
+{
+ "modele": {
+  "n": 1628585,
+  "echantillon": 30000,
+  "grille": [
+   {
+    "k": 2,
+    "cout": 92841.22580272399,
+    "silhouette": 0.9163933506029251,
+    "coude": 0.0
+   },
+   {
+    "k": 3,
+    "cout": 62504.287061308656,
+    "silhouette": 0.7407750942301561,
+    "coude": 0.31180592606266727
+   },
+   {
+    "k": 4,
+    "cout": 56989.70597436508,
+    "silhouette": 0.739491030497588,
+    "coude": 0.2048408662096688
+   },
+   {
+    "k": 5,
+    "cout": 39339.03939580295,
+    "silhouette": 0.7964645097223679,
+    "coude": 0.3026202773383114
+   },
+   {
+    "k": 6,
+    "cout": 35434.69414145593,
+    "silhouette": 0.7980211329223542,
+    "coude": 0.16848938349968767
+   },
+   {
+    "k": 7,
+    "cout": 33566.9243603824,
+    "silhouette": 0.7969390406940754,
+    "coude": 0.0
+   }
+  ],
+  "k": 5,
+  "silhouette": 0.7978524181336271,
+  "ari": 0.9955393278656275,
+  "contingence": [
+   [
+    0,
+    0,
+    3550,
+    0,
+    0
+   ],
+   [
+    21721,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    9,
+    1267
+   ],
+   [
+    0,
+    0,
+    0,
+    743,
+    0
+   ],
+   [
+    40,
+    2670,
+    0,
+    0,
+    0
+   ]
+  ],
+  "segments": [
+   {
+    "id": 0,
+    "n": 1183032,
+    "ca": 264.42,
+    "articles": 192,
+    "pages": 2101042,
+    "sessions": 159,
+    "acheteurs": 159,
+    "recence": 152.99644050203207,
+    "frequence": 0.00013440042196660783,
+    "montant": 0.00022351043758748709,
+    "ratio": 1.775947170772501,
+    "categories": 1.1729192447879686,
+    "panier": 0.00022351043758748709,
+    "abandon": 4.649071200102786e-06,
+    "nom": "Visiteurs"
+   },
+   {
+    "id": 1,
+    "n": 68740,
+    "ca": 2129621.549999985,
+    "articles": 394607,
+    "pages": 921780,
+    "sessions": 72196,
+    "acheteurs": 68740,
+    "recence": 87.75416060517894,
+    "frequence": 1.0502764038405585,
+    "montant": 30.980819755600596,
+    "ratio": 3.3327678354308476,
+    "categories": 5.615624090776841,
+    "panier": 29.74750279555791,
+    "abandon": 0.36658210601013325,
+    "nom": "Acheteurs occasionnels"
+   },
+   {
+    "id": 2,
+    "n": 140170,
+    "ca": 119.77,
+    "articles": 55,
+    "pages": 2966808,
+    "sessions": 50,
+    "acheteurs": 50,
+    "recence": 152.98703716915173,
+    "frequence": 0.00035670970963829634,
+    "montant": 0.000854462438467575,
+    "ratio": 21.165270742669616,
+    "categories": 6.3758721552400655,
+    "panier": 0.000854462438467575,
+    "abandon": 0.6497588557431961,
+    "nom": "Explorateurs"
+   },
+   {
+    "id": 3,
+    "n": 41018,
+    "ca": 4181631.4200000055,
+    "articles": 884035,
+    "pages": 3263026,
+    "sessions": 82298,
+    "acheteurs": 41018,
+    "recence": 43.091301379882005,
+    "frequence": 2.006387439660637,
+    "montant": 101.94625335218699,
+    "ratio": 6.1322106624679185,
+    "categories": 20.850333999707445,
+    "panier": 54.88106690591001,
+    "abandon": 0.6761831779881302,
+    "nom": "Acheteurs réguliers"
+   },
+   {
+    "id": 4,
+    "n": 195625,
+    "ca": 52.57000000000001,
+    "articles": 41,
+    "pages": 339576,
+    "sessions": 32,
+    "acheteurs": 32,
+    "recence": 152.99599233226837,
+    "frequence": 0.0001635782747603834,
+    "montant": 0.00026872843450479237,
+    "ratio": 1.7358006389776357,
+    "categories": 1.0634888178913737,
+    "panier": 0.00026872843450479237,
+    "abandon": 0.9999846645367412,
+    "nom": "Paniers en attente"
+   }
+  ],
+  "colonnes": [
+   "recence",
+   "frequence",
+   "montant",
+   "ratio",
+   "categories",
+   "panier",
+   "abandon"
+  ],
+  "mean": [
+   147.47370201739642,
+   0.055489058007504304,
+   0.24056482603576154,
+   1.1006476678234967,
+   0.9295136532968105,
+   0.22713533494894572,
+   0.20854836214958258
+  ],
+  "std": [
+   23.45915756628485,
+   0.219368889185269,
+   0.9272202862926137,
+   0.6975577668375348,
+   0.5551095427650068,
+   0.8684430359347984,
+   0.3983050750587265
+  ],
+  "centres": [
+   [
+    0.235419301354765,
+    -0.2525239515054995,
+    -0.25931862310217807,
+    -0.23753614623652244,
+    -0.30825371765453236,
+    -0.26140574277816614,
+    -0.523577845572218
+   ],
+   [
+    -2.54568141432501,
+    2.9981694889047596,
+    3.168776097106076,
+    0.030426647446614278,
+    1.342051154323506,
+    3.3612508914508976,
+    0.39676557934203005
+   ],
+   [
+    0.23501846288291328,
+    -0.25182151344760273,
+    -0.2590398942378759,
+    2.326066432617981,
+    1.596742330455815,
+    -0.26110814921256736,
+    1.1077199895797862
+   ],
+   [
+    -4.449537471351228,
+    4.323212462421152,
+    4.290626137095483,
+    0.5673448766326505,
+    3.481187350183361,
+    4.045274661220112,
+    1.1740619066166442
+   ],
+   [
+    0.23540019709855708,
+    -0.2524317572704726,
+    -0.2592854722224208,
+    -0.35984536536732603,
+    -0.4814583996675611,
+    -0.26137034820512545,
+    1.9870103394247807
+   ]
+  ]
+ },
+ "audit": {
+  "brut": 20692840,
+  "negatifs": 131,
+  "sessions_absentes": 4598,
+  "marques_absentes": 8757117,
+  "codes_absents": 20339246,
+  "valides": 20688111,
+  "jours": [
+   {
+    "jour": "2019-10-01",
+    "view": 61206,
+    "cart": 45786,
+    "remove_from_cart": 19462,
+    "purchase": 8466
+   },
+   {
+    "jour": "2019-10-02",
+    "view": 76495,
+    "cart": 84997,
+    "remove_from_cart": 19956,
+    "purchase": 9098
+   },
+   {
+    "jour": "2019-10-03",
+    "view": 56932,
+    "cart": 35186,
+    "remove_from_cart": 17658,
+    "purchase": 8856
+   },
+   {
+    "jour": "2019-10-04",
+    "view": 53672,
+    "cart": 30962,
+    "remove_from_cart": 17759,
+    "purchase": 7560
+   },
+   {
+    "jour": "2019-10-05",
+    "view": 49410,
+    "cart": 30653,
+    "remove_from_cart": 14750,
+    "purchase": 5933
+   },
+   {
+    "jour": "2019-10-06",
+    "view": 72913,
+    "cart": 76346,
+    "remove_from_cart": 19037,
+    "purchase": 7262
+   },
+   {
+    "jour": "2019-10-07",
+    "view": 75895,
+    "cart": 63550,
+    "remove_from_cart": 22266,
+    "purchase": 9363
+   },
+   {
+    "jour": "2019-10-08",
+    "view": 64945,
+    "cart": 45252,
+    "remove_from_cart": 20808,
+    "purchase": 8588
+   },
+   {
+    "jour": "2019-10-09",
+    "view": 65428,
+    "cart": 37433,
+    "remove_from_cart": 20953,
+    "purchase": 8445
+   },
+   {
+    "jour": "2019-10-10",
+    "view": 60943,
+    "cart": 36079,
+    "remove_from_cart": 20342,
+    "purchase": 8106
+   },
+   {
+    "jour": "2019-10-11",
+    "view": 57090,
+    "cart": 31072,
+    "remove_from_cart": 17849,
+    "purchase": 6910
+   },
+   {
+    "jour": "2019-10-12",
+    "view": 52634,
+    "cart": 30134,
+    "remove_from_cart": 16173,
+    "purchase": 6421
+   },
+   {
+    "jour": "2019-10-13",
+    "view": 53937,
+    "cart": 32906,
+    "remove_from_cart": 16772,
+    "purchase": 7076
+   },
+   {
+    "jour": "2019-10-14",
+    "view": 62180,
+    "cart": 37196,
+    "remove_from_cart": 20185,
+    "purchase": 7992
+   },
+   {
+    "jour": "2019-10-15",
+    "view": 59859,
+    "cart": 37016,
+    "remove_from_cart": 19006,
+    "purchase": 8289
+   },
+   {
+    "jour": "2019-10-16",
+    "view": 62999,
+    "cart": 37818,
+    "remove_from_cart": 19592,
+    "purchase": 9087
+   },
+   {
+    "jour": "2019-10-17",
+    "view": 61969,
+    "cart": 36597,
+    "remove_from_cart": 19563,
+    "purchase": 9219
+   },
+   {
+    "jour": "2019-10-18",
+    "view": 57519,
+    "cart": 30644,
+    "remove_from_cart": 17007,
+    "purchase": 7910
+   },
+   {
+    "jour": "2019-10-19",
+    "view": 49684,
+    "cart": 27239,
+    "remove_from_cart": 15346,
+    "purchase": 6055
+   },
+   {
+    "jour": "2019-10-20",
+    "view": 52723,
+    "cart": 31236,
+    "remove_from_cart": 17416,
+    "purchase": 6822
+   },
+   {
+    "jour": "2019-10-21",
+    "view": 63875,
+    "cart": 39396,
+    "remove_from_cart": 20604,
+    "purchase": 8856
+   },
+   {
+    "jour": "2019-10-22",
+    "view": 62444,
+    "cart": 36953,
+    "remove_from_cart": 21411,
+    "purchase": 8631
+   },
+   {
+    "jour": "2019-10-23",
+    "view": 61589,
+    "cart": 36744,
+    "remove_from_cart": 19427,
+    "purchase": 8700
+   },
+   {
+    "jour": "2019-10-24",
+    "view": 59665,
+    "cart": 35160,
+    "remove_from_cart": 19544,
+    "purchase": 8759
+   },
+   {
+    "jour": "2019-10-25",
+    "view": 52938,
+    "cart": 30738,
+    "remove_from_cart": 15666,
+    "purchase": 7008
+   },
+   {
+    "jour": "2019-10-26",
+    "view": 51362,
+    "cart": 30260,
+    "remove_from_cart": 16304,
+    "purchase": 5286
+   },
+   {
+    "jour": "2019-10-27",
+    "view": 57407,
+    "cart": 35738,
+    "remove_from_cart": 19580,
+    "purchase": 7798
+   },
+   {
+    "jour": "2019-10-28",
+    "view": 63193,
+    "cart": 35979,
+    "remove_from_cart": 18243,
+    "purchase": 8357
+   },
+   {
+    "jour": "2019-10-29",
+    "view": 64001,
+    "cart": 36869,
+    "remove_from_cart": 18956,
+    "purchase": 8456
+   },
+   {
+    "jour": "2019-10-30",
+    "view": 59662,
+    "cart": 34760,
+    "remove_from_cart": 17403,
+    "purchase": 7924
+   },
+   {
+    "jour": "2019-10-31",
+    "view": 57478,
+    "cart": 33057,
+    "remove_from_cart": 18432,
+    "purchase": 8028
+   },
+   {
+    "jour": "2019-11-01",
+    "view": 52768,
+    "cart": 33242,
+    "remove_from_cart": 18377,
+    "purchase": 7751
+   },
+   {
+    "jour": "2019-11-02",
+    "view": 52464,
+    "cart": 31899,
+    "remove_from_cart": 16173,
+    "purchase": 7412
+   },
+   {
+    "jour": "2019-11-03",
+    "view": 57794,
+    "cart": 35251,
+    "remove_from_cart": 18594,
+    "purchase": 7786
+   },
+   {
+    "jour": "2019-11-04",
+    "view": 62235,
+    "cart": 38160,
+    "remove_from_cart": 21830,
+    "purchase": 8048
+   },
+   {
+    "jour": "2019-11-05",
+    "view": 69116,
+    "cart": 41155,
+    "remove_from_cart": 22654,
+    "purchase": 8885
+   },
+   {
+    "jour": "2019-11-06",
+    "view": 65614,
+    "cart": 39378,
+    "remove_from_cart": 21058,
+    "purchase": 8706
+   },
+   {
+    "jour": "2019-11-07",
+    "view": 79046,
+    "cart": 53275,
+    "remove_from_cart": 30583,
+    "purchase": 16475
+   },
+   {
+    "jour": "2019-11-08",
+    "view": 73466,
+    "cart": 45224,
+    "remove_from_cart": 26759,
+    "purchase": 16617
+   },
+   {
+    "jour": "2019-11-09",
+    "view": 55893,
+    "cart": 30807,
+    "remove_from_cart": 16052,
+    "purchase": 5440
+   },
+   {
+    "jour": "2019-11-10",
+    "view": 57301,
+    "cart": 34050,
+    "remove_from_cart": 17117,
+    "purchase": 6203
+   },
+   {
+    "jour": "2019-11-11",
+    "view": 65537,
+    "cart": 36878,
+    "remove_from_cart": 19860,
+    "purchase": 8916
+   },
+   {
+    "jour": "2019-11-12",
+    "view": 61301,
+    "cart": 36548,
+    "remove_from_cart": 18500,
+    "purchase": 8181
+   },
+   {
+    "jour": "2019-11-13",
+    "view": 64949,
+    "cart": 38060,
+    "remove_from_cart": 20846,
+    "purchase": 8431
+   },
+   {
+    "jour": "2019-11-14",
+    "view": 61719,
+    "cart": 37343,
+    "remove_from_cart": 20184,
+    "purchase": 7626
+   },
+   {
+    "jour": "2019-11-15",
+    "view": 56729,
+    "cart": 34707,
+    "remove_from_cart": 18681,
+    "purchase": 6855
+   },
+   {
+    "jour": "2019-11-16",
+    "view": 51393,
+    "cart": 30991,
+    "remove_from_cart": 17757,
+    "purchase": 7026
+   },
+   {
+    "jour": "2019-11-17",
+    "view": 57467,
+    "cart": 35401,
+    "remove_from_cart": 19112,
+    "purchase": 7937
+   },
+   {
+    "jour": "2019-11-18",
+    "view": 68751,
+    "cart": 41579,
+    "remove_from_cart": 23156,
+    "purchase": 9579
+   },
+   {
+    "jour": "2019-11-19",
+    "view": 66084,
+    "cart": 39373,
+    "remove_from_cart": 19534,
+    "purchase": 9231
+   },
+   {
+    "jour": "2019-11-20",
+    "view": 63608,
+    "cart": 38781,
+    "remove_from_cart": 21434,
+    "purchase": 8866
+   },
+   {
+    "jour": "2019-11-21",
+    "view": 89911,
+    "cart": 65668,
+    "remove_from_cart": 35971,
+    "purchase": 16121
+   },
+   {
+    "jour": "2019-11-22",
+    "view": 111241,
+    "cart": 80062,
+    "remove_from_cart": 41874,
+    "purchase": 22777
+   },
+   {
+    "jour": "2019-11-23",
+    "view": 85167,
+    "cart": 56299,
+    "remove_from_cart": 30951,
+    "purchase": 15482
+   },
+   {
+    "jour": "2019-11-24",
+    "view": 86742,
+    "cart": 55022,
+    "remove_from_cart": 32823,
+    "purchase": 20464
+   },
+   {
+    "jour": "2019-11-25",
+    "view": 69497,
+    "cart": 37211,
+    "remove_from_cart": 20894,
+    "purchase": 6983
+   },
+   {
+    "jour": "2019-11-26",
+    "view": 65873,
+    "cart": 35345,
+    "remove_from_cart": 18627,
+    "purchase": 8037
+   },
+   {
+    "jour": "2019-11-27",
+    "view": 69246,
+    "cart": 39624,
+    "remove_from_cart": 21298,
+    "purchase": 8202
+   },
+   {
+    "jour": "2019-11-28",
+    "view": 95785,
+    "cart": 65508,
+    "remove_from_cart": 34729,
+    "purchase": 16971
+   },
+   {
+    "jour": "2019-11-29",
+    "view": 88782,
+    "cart": 57575,
+    "remove_from_cart": 31486,
+    "purchase": 17989
+   },
+   {
+    "jour": "2019-11-30",
+    "view": 70505,
+    "cart": 44604,
+    "remove_from_cart": 24202,
+    "purchase": 13256
+   },
+   {
+    "jour": "2019-12-01",
+    "view": 59525,
+    "cart": 33903,
+    "remove_from_cart": 19381,
+    "purchase": 7230
+   },
+   {
+    "jour": "2019-12-02",
+    "view": 64918,
+    "cart": 35518,
+    "remove_from_cart": 18357,
+    "purchase": 9072
+   },
+   {
+    "jour": "2019-12-03",
+    "view": 63499,
+    "cart": 38329,
+    "remove_from_cart": 20066,
+    "purchase": 8212
+   },
+   {
+    "jour": "2019-12-04",
+    "view": 65466,
+    "cart": 36834,
+    "remove_from_cart": 19702,
+    "purchase": 8366
+   },
+   {
+    "jour": "2019-12-05",
+    "view": 61441,
+    "cart": 33255,
+    "remove_from_cart": 18391,
+    "purchase": 7761
+   },
+   {
+    "jour": "2019-12-06",
+    "view": 56880,
+    "cart": 32306,
+    "remove_from_cart": 17234,
+    "purchase": 7379
+   },
+   {
+    "jour": "2019-12-07",
+    "view": 53906,
+    "cart": 28250,
+    "remove_from_cart": 16092,
+    "purchase": 6014
+   },
+   {
+    "jour": "2019-12-08",
+    "view": 57433,
+    "cart": 32539,
+    "remove_from_cart": 18189,
+    "purchase": 6592
+   },
+   {
+    "jour": "2019-12-09",
+    "view": 73980,
+    "cart": 41294,
+    "remove_from_cart": 24056,
+    "purchase": 9293
+   },
+   {
+    "jour": "2019-12-10",
+    "view": 68675,
+    "cart": 38082,
+    "remove_from_cart": 22836,
+    "purchase": 9793
+   },
+   {
+    "jour": "2019-12-11",
+    "view": 69922,
+    "cart": 37426,
+    "remove_from_cart": 20534,
+    "purchase": 9387
+   },
+   {
+    "jour": "2019-12-12",
+    "view": 65574,
+    "cart": 36079,
+    "remove_from_cart": 20127,
+    "purchase": 9395
+   },
+   {
+    "jour": "2019-12-13",
+    "view": 59931,
+    "cart": 29753,
+    "remove_from_cart": 17070,
+    "purchase": 7791
+   },
+   {
+    "jour": "2019-12-14",
+    "view": 53096,
+    "cart": 28483,
+    "remove_from_cart": 16522,
+    "purchase": 6036
+   },
+   {
+    "jour": "2019-12-15",
+    "view": 60267,
+    "cart": 30723,
+    "remove_from_cart": 17046,
+    "purchase": 7019
+   },
+   {
+    "jour": "2019-12-16",
+    "view": 67275,
+    "cart": 36681,
+    "remove_from_cart": 20417,
+    "purchase": 9222
+   },
+   {
+    "jour": "2019-12-17",
+    "view": 63769,
+    "cart": 32940,
+    "remove_from_cart": 18510,
+    "purchase": 8419
+   },
+   {
+    "jour": "2019-12-18",
+    "view": 64308,
+    "cart": 32659,
+    "remove_from_cart": 17488,
+    "purchase": 7817
+   },
+   {
+    "jour": "2019-12-19",
+    "view": 58845,
+    "cart": 28775,
+    "remove_from_cart": 15953,
+    "purchase": 7142
+   },
+   {
+    "jour": "2019-12-20",
+    "view": 49262,
+    "cart": 25868,
+    "remove_from_cart": 13281,
+    "purchase": 6304
+   },
+   {
+    "jour": "2019-12-21",
+    "view": 49523,
+    "cart": 24475,
+    "remove_from_cart": 12604,
+    "purchase": 5601
+   },
+   {
+    "jour": "2019-12-22",
+    "view": 52163,
+    "cart": 27593,
+    "remove_from_cart": 14615,
+    "purchase": 6084
+   },
+   {
+    "jour": "2019-12-23",
+    "view": 58343,
+    "cart": 29720,
+    "remove_from_cart": 15492,
+    "purchase": 6925
+   },
+   {
+    "jour": "2019-12-24",
+    "view": 54574,
+    "cart": 29249,
+    "remove_from_cart": 14147,
+    "purchase": 6895
+   },
+   {
+    "jour": "2019-12-25",
+    "view": 54125,
+    "cart": 26881,
+    "remove_from_cart": 14348,
+    "purchase": 6664
+   },
+   {
+    "jour": "2019-12-26",
+    "view": 46667,
+    "cart": 23025,
+    "remove_from_cart": 11612,
+    "purchase": 5908
+   },
+   {
+    "jour": "2019-12-27",
+    "view": 41297,
+    "cart": 19696,
+    "remove_from_cart": 11257,
+    "purchase": 4702
+   },
+   {
+    "jour": "2019-12-28",
+    "view": 41475,
+    "cart": 20625,
+    "remove_from_cart": 10441,
+    "purchase": 4779
+   },
+   {
+    "jour": "2019-12-29",
+    "view": 40668,
+    "cart": 18301,
+    "remove_from_cart": 9139,
+    "purchase": 3490
+   },
+   {
+    "jour": "2019-12-30",
+    "view": 34194,
+    "cart": 14872,
+    "remove_from_cart": 7268,
+    "purchase": 2632
+   },
+   {
+    "jour": "2019-12-31",
+    "view": 17215,
+    "cart": 6914,
+    "remove_from_cart": 4207,
+    "purchase": 1125
+   },
+   {
+    "jour": "2020-01-01",
+    "view": 39629,
+    "cart": 21452,
+    "remove_from_cart": 11727,
+    "purchase": 3268
+   },
+   {
+    "jour": "2020-01-02",
+    "view": 49911,
+    "cart": 27453,
+    "remove_from_cart": 15436,
+    "purchase": 4871
+   },
+   {
+    "jour": "2020-01-03",
+    "view": 55438,
+    "cart": 30524,
+    "remove_from_cart": 17799,
+    "purchase": 6027
+   },
+   {
+    "jour": "2020-01-04",
+    "view": 55932,
+    "cart": 30189,
+    "remove_from_cart": 17233,
+    "purchase": 6599
+   },
+   {
+    "jour": "2020-01-05",
+    "view": 58220,
+    "cart": 32186,
+    "remove_from_cart": 17062,
+    "purchase": 7218
+   },
+   {
+    "jour": "2020-01-06",
+    "view": 52686,
+    "cart": 28355,
+    "remove_from_cart": 14827,
+    "purchase": 6362
+   },
+   {
+    "jour": "2020-01-07",
+    "view": 59649,
+    "cart": 33572,
+    "remove_from_cart": 17625,
+    "purchase": 7559
+   },
+   {
+    "jour": "2020-01-08",
+    "view": 64137,
+    "cart": 35095,
+    "remove_from_cart": 17497,
+    "purchase": 7600
+   },
+   {
+    "jour": "2020-01-09",
+    "view": 70335,
+    "cart": 38988,
+    "remove_from_cart": 19602,
+    "purchase": 8764
+   },
+   {
+    "jour": "2020-01-10",
+    "view": 65478,
+    "cart": 33382,
+    "remove_from_cart": 17299,
+    "purchase": 8566
+   },
+   {
+    "jour": "2020-01-11",
+    "view": 65254,
+    "cart": 33058,
+    "remove_from_cart": 17631,
+    "purchase": 7460
+   },
+   {
+    "jour": "2020-01-12",
+    "view": 71525,
+    "cart": 37784,
+    "remove_from_cart": 20305,
+    "purchase": 8140
+   },
+   {
+    "jour": "2020-01-13",
+    "view": 75502,
+    "cart": 43419,
+    "remove_from_cart": 23190,
+    "purchase": 10119
+   },
+   {
+    "jour": "2020-01-14",
+    "view": 76981,
+    "cart": 42812,
+    "remove_from_cart": 24807,
+    "purchase": 10304
+   },
+   {
+    "jour": "2020-01-15",
+    "view": 74984,
+    "cart": 42998,
+    "remove_from_cart": 22711,
+    "purchase": 9950
+   },
+   {
+    "jour": "2020-01-16",
+    "view": 69022,
+    "cart": 38768,
+    "remove_from_cart": 21250,
+    "purchase": 9341
+   },
+   {
+    "jour": "2020-01-17",
+    "view": 65061,
+    "cart": 36819,
+    "remove_from_cart": 20972,
+    "purchase": 9259
+   },
+   {
+    "jour": "2020-01-18",
+    "view": 57413,
+    "cart": 31595,
+    "remove_from_cart": 17100,
+    "purchase": 6191
+   },
+   {
+    "jour": "2020-01-19",
+    "view": 65061,
+    "cart": 35610,
+    "remove_from_cart": 19907,
+    "purchase": 8152
+   },
+   {
+    "jour": "2020-01-20",
+    "view": 72899,
+    "cart": 40078,
+    "remove_from_cart": 22204,
+    "purchase": 9008
+   },
+   {
+    "jour": "2020-01-21",
+    "view": 70677,
+    "cart": 41072,
+    "remove_from_cart": 21216,
+    "purchase": 9160
+   },
+   {
+    "jour": "2020-01-22",
+    "view": 66252,
+    "cart": 36858,
+    "remove_from_cart": 19458,
+    "purchase": 9079
+   },
+   {
+    "jour": "2020-01-23",
+    "view": 69528,
+    "cart": 37350,
+    "remove_from_cart": 19531,
+    "purchase": 8688
+   },
+   {
+    "jour": "2020-01-24",
+    "view": 66080,
+    "cart": 34883,
+    "remove_from_cart": 19015,
+    "purchase": 8770
+   },
+   {
+    "jour": "2020-01-25",
+    "view": 58138,
+    "cart": 31287,
+    "remove_from_cart": 17558,
+    "purchase": 6761
+   },
+   {
+    "jour": "2020-01-26",
+    "view": 65300,
+    "cart": 34732,
+    "remove_from_cart": 18605,
+    "purchase": 8174
+   },
+   {
+    "jour": "2020-01-27",
+    "view": 88658,
+    "cart": 55561,
+    "remove_from_cart": 32479,
+    "purchase": 18309
+   },
+   {
+    "jour": "2020-01-28",
+    "view": 81972,
+    "cart": 48214,
+    "remove_from_cart": 27402,
+    "purchase": 17348
+   },
+   {
+    "jour": "2020-01-29",
+    "view": 70949,
+    "cart": 39763,
+    "remove_from_cart": 19891,
+    "purchase": 7600
+   },
+   {
+    "jour": "2020-01-30",
+    "view": 68602,
+    "cart": 38644,
+    "remove_from_cart": 20715,
+    "purchase": 7581
+   },
+   {
+    "jour": "2020-01-31",
+    "view": 66218,
+    "cart": 35242,
+    "remove_from_cart": 17620,
+    "purchase": 7343
+   },
+   {
+    "jour": "2020-02-01",
+    "view": 68479,
+    "cart": 39616,
+    "remove_from_cart": 20645,
+    "purchase": 7430
+   },
+   {
+    "jour": "2020-02-02",
+    "view": 72640,
+    "cart": 43139,
+    "remove_from_cart": 22569,
+    "purchase": 8711
+   },
+   {
+    "jour": "2020-02-03",
+    "view": 80015,
+    "cart": 50251,
+    "remove_from_cart": 25115,
+    "purchase": 9991
+   },
+   {
+    "jour": "2020-02-04",
+    "view": 75007,
+    "cart": 43192,
+    "remove_from_cart": 22733,
+    "purchase": 8931
+   },
+   {
+    "jour": "2020-02-05",
+    "view": 72997,
+    "cart": 44220,
+    "remove_from_cart": 24732,
+    "purchase": 9497
+   },
+   {
+    "jour": "2020-02-06",
+    "view": 69231,
+    "cart": 38491,
+    "remove_from_cart": 22652,
+    "purchase": 9203
+   },
+   {
+    "jour": "2020-02-07",
+    "view": 66676,
+    "cart": 37735,
+    "remove_from_cart": 19203,
+    "purchase": 7878
+   },
+   {
+    "jour": "2020-02-08",
+    "view": 59045,
+    "cart": 33906,
+    "remove_from_cart": 17535,
+    "purchase": 7194
+   },
+   {
+    "jour": "2020-02-09",
+    "view": 68226,
+    "cart": 39817,
+    "remove_from_cart": 23188,
+    "purchase": 8636
+   },
+   {
+    "jour": "2020-02-10",
+    "view": 74898,
+    "cart": 42227,
+    "remove_from_cart": 23693,
+    "purchase": 8966
+   },
+   {
+    "jour": "2020-02-11",
+    "view": 71855,
+    "cart": 39695,
+    "remove_from_cart": 20954,
+    "purchase": 9435
+   },
+   {
+    "jour": "2020-02-12",
+    "view": 75114,
+    "cart": 44498,
+    "remove_from_cart": 24965,
+    "purchase": 9561
+   },
+   {
+    "jour": "2020-02-13",
+    "view": 67045,
+    "cart": 38671,
+    "remove_from_cart": 19567,
+    "purchase": 9087
+   },
+   {
+    "jour": "2020-02-14",
+    "view": 57627,
+    "cart": 30593,
+    "remove_from_cart": 17312,
+    "purchase": 6943
+   },
+   {
+    "jour": "2020-02-15",
+    "view": 58731,
+    "cart": 33628,
+    "remove_from_cart": 17944,
+    "purchase": 6029
+   },
+   {
+    "jour": "2020-02-16",
+    "view": 63011,
+    "cart": 36147,
+    "remove_from_cart": 18924,
+    "purchase": 7401
+   },
+   {
+    "jour": "2020-02-17",
+    "view": 71298,
+    "cart": 42476,
+    "remove_from_cart": 22836,
+    "purchase": 9032
+   },
+   {
+    "jour": "2020-02-18",
+    "view": 69910,
+    "cart": 39005,
+    "remove_from_cart": 22280,
+    "purchase": 8688
+   },
+   {
+    "jour": "2020-02-19",
+    "view": 70493,
+    "cart": 39896,
+    "remove_from_cart": 22014,
+    "purchase": 8931
+   },
+   {
+    "jour": "2020-02-20",
+    "view": 63757,
+    "cart": 34995,
+    "remove_from_cart": 17700,
+    "purchase": 8380
+   },
+   {
+    "jour": "2020-02-21",
+    "view": 57133,
+    "cart": 30144,
+    "remove_from_cart": 15770,
+    "purchase": 7555
+   },
+   {
+    "jour": "2020-02-22",
+    "view": 53181,
+    "cart": 28594,
+    "remove_from_cart": 15262,
+    "purchase": 6180
+   },
+   {
+    "jour": "2020-02-23",
+    "view": 56846,
+    "cart": 33572,
+    "remove_from_cart": 17262,
+    "purchase": 6230
+   },
+   {
+    "jour": "2020-02-24",
+    "view": 64893,
+    "cart": 39561,
+    "remove_from_cart": 21519,
+    "purchase": 8018
+   },
+   {
+    "jour": "2020-02-25",
+    "view": 72590,
+    "cart": 42506,
+    "remove_from_cart": 24198,
+    "purchase": 9716
+   },
+   {
+    "jour": "2020-02-26",
+    "view": 71080,
+    "cart": 39866,
+    "remove_from_cart": 22336,
+    "purchase": 9125
+   },
+   {
+    "jour": "2020-02-27",
+    "view": 70437,
+    "cart": 38973,
+    "remove_from_cart": 21029,
+    "purchase": 9722
+   },
+   {
+    "jour": "2020-02-28",
+    "view": 66279,
+    "cart": 35826,
+    "remove_from_cart": 18729,
+    "purchase": 8326
+   },
+   {
+    "jour": "2020-02-29",
+    "view": 64525,
+    "cart": 36839,
+    "remove_from_cart": 19839,
+    "purchase": 7053
+   }
+  ],
+  "net": 19579533
+ },
+ "validation": {
+  "matrice": [
+   [
+    2240,
+    21,
+    416,
+    26,
+    120
+   ],
+   [
+    0,
+    338,
+    0,
+    95,
+    0
+   ],
+   [
+    0,
+    2,
+    2455,
+    122,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    2126,
+    0
+   ],
+   [
+    0,
+    19,
+    196,
+    40,
+    397
+   ]
+  ],
+  "nouveaux": [
+   8909,
+   171,
+   423,
+   118,
+   945
+  ],
+  "comparaisons": 8613,
+  "ecarts": 0,
+  "migrations": 1057,
+  "exemple": {
+   "id": 330122960,
+   "avant": 2,
+   "apres": 3,
+   "ancien": [
+    153,
+    0,
+    0.0,
+    29.0,
+    14,
+    0.0,
+    1.0
+   ],
+   "nouveau": [
+    1,
+    1,
+    9.57,
+    22.666666666666668,
+    20,
+    9.57,
+    0.75
+   ]
+  }
+ }
+}
