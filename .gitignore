@@ -1,0 +1,11 @@
+.env
+data/*
+!data/demo.zip
+*.pyc
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+artifacts/
+spark-warehouse/
+.DS_Store
+!data/modele_reference.zip
