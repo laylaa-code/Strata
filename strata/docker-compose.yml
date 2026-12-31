@@ -1,0 +1,156 @@
+name: strata-${MODE:-demo}
+
+x-app: &app
+  image: strata:1
+  pull_policy: never
+  environment: &vars
+    MODE: ${MODE:-demo}
+    DATA: /app/runs/${MODE:-demo}
+    LAKE: hdfs://namenode:9000/strata
+    DATABASE: strata_${MODE:-demo}
+    SPARK_MASTER: local[2]
+    PYSPARK_SUBMIT_ARGS: --driver-memory ${SPARK_MEMORY:-3g} pyspark-shell
+    JAVA_TOOL_OPTIONS: -XX:ActiveProcessorCount=3
+    RATE: ${RATE:-8}
+  volumes:
+    - ./strata:/app/strata:ro
+    - ./data:/app/data:ro
+    - runs:/app/runs
+    - ./tests:/app/tests:ro
+    - ./.streamlit:/app/.streamlit:ro
+    - ./docs:/app/docs
+  depends_on:
+    batch: {condition: service_completed_successfully}
+
+services:
+  namenode:
+    image: strata-hdfs:1
+    build: {context: ., dockerfile: Dockerfile.hdfs}
+    restart: unless-stopped
+    hostname: namenode
+    command: ["bash", "/hdfs.sh", "namenode"]
+    volumes: ["nn:/hdfs", "./strata/hdfs.sh:/hdfs.sh:ro"]
+    healthcheck:
+      test: ["CMD-SHELL", "bash -c 'echo > /dev/tcp/namenode/9000'"]
+      interval: 5s
+      retries: 40
+
+  datanode:
+    image: strata-hdfs:1
+    pull_policy: never
+    restart: unless-stopped
+    hostname: datanode
+    command: ["bash", "/hdfs.sh", "datanode"]
+    volumes: ["dn:/hdfs", "./strata/hdfs.sh:/hdfs.sh:ro"]
+    depends_on:
+      namenode: {condition: service_healthy}
+    healthcheck:
+      test: ["CMD-SHELL", "export HADOOP_YARN_HOME=/opt/hadoop HADOOP_MAPRED_HOME=/opt/hadoop; hdfs dfsadmin -report | grep -q 'Live datanodes (1)' && hdfs dfsadmin -safemode get | grep -q OFF"]
+      interval: 120s
+      timeout: 35s
+      start_interval: 5s
+      start_period: 60s
+      retries: 10
+
+  mongo:
+    image: mongo:7.0
+    restart: unless-stopped
+    command: ["mongod", "--bind_ip_all", "--wiredTigerCacheSizeGB", "0.5"]
+    volumes: ["mongo:/data/db"]
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping').ok"]
+      interval: 20s
+      timeout: 12s
+      retries: 12
+
+  kafka:
+    image: apache/kafka:3.9.1
+    restart: unless-stopped
+    hostname: kafka
+    environment:
+      CLUSTER_ID: ukVPZndIQqWoLRPLzu4gFw
+      KAFKA_NODE_ID: 1
+      KAFKA_PROCESS_ROLES: broker,controller
+      KAFKA_LISTENERS: PLAINTEXT://:9092,CONTROLLER://:9093
+      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://kafka:9092
+      KAFKA_CONTROLLER_LISTENER_NAMES: CONTROLLER
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: CONTROLLER:PLAINTEXT,PLAINTEXT:PLAINTEXT
+      KAFKA_CONTROLLER_QUORUM_VOTERS: 1@kafka:9093
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_MIN_ISR: 1
+      KAFKA_AUTO_CREATE_TOPICS_ENABLE: "false"
+      KAFKA_LOG_DIRS: /var/lib/kafka/data
+      KAFKA_HEAP_OPTS: "-Xms256m -Xmx512m"
+    volumes: ["kafka:/var/lib/kafka/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "/opt/kafka/bin/kafka-topics.sh --bootstrap-server kafka:9092 --list >/dev/null"]
+      start_period: 60s
+      start_interval: 10s
+      interval: 90s
+      timeout: 25s
+      retries: 10
+
+  topic:
+    image: apache/kafka:3.9.1
+    depends_on:
+      kafka: {condition: service_healthy}
+    entrypoint: ["/opt/kafka/bin/kafka-topics.sh"]
+    command: ["--bootstrap-server","kafka:9092","--create","--if-not-exists","--topic","events","--partitions","3","--replication-factor","1"]
+
+  batch:
+    <<: *app
+    build: .
+    depends_on:
+      mongo: {condition: service_healthy}
+      datanode: {condition: service_healthy}
+    command: ["python","-m","strata.batch"]
+
+  streaming:
+    <<: *app
+    environment:
+      <<: *vars
+      PARTITIONS: "4"
+      PYSPARK_SUBMIT_ARGS: --driver-memory 1536m pyspark-shell
+    depends_on:
+      batch: {condition: service_completed_successfully}
+      topic: {condition: service_completed_successfully}
+    command: ["python","-m","strata.stream"]
+    restart: unless-stopped
+
+  producer:
+    <<: *app
+    depends_on:
+      streaming: {condition: service_started}
+    command: ["python","-m","strata.producer"]
+    restart: on-failure
+
+  correction:
+    <<: *app
+    restart: unless-stopped
+    environment:
+      <<: *vars
+      INTERVAL: ${INTERVAL:-3600}
+    command: ["sh","-c",'while sleep "$$INTERVAL"; do python -m strata.reconcile; done']
+
+  dashboard:
+    <<: *app
+    depends_on:
+      batch: {condition: service_completed_successfully}
+      topic: {condition: service_completed_successfully}
+    restart: unless-stopped
+    ports: ["127.0.0.1:${STRATA_PORT:-8502-8510}:8501"]
+    command: ["python","-m","streamlit","run","strata/app.py","--server.address=0.0.0.0"]
+
+  notebook:
+    <<: *app
+    profiles: ["analyse"]
+    ports: ["127.0.0.1:8888:8888"]
+    command: ["python","-m","jupyterlab","--ip=0.0.0.0","--allow-root","--no-browser","--ServerApp.root_dir=/app/docs"]
+
+volumes:
+  runs:
+  mongo:
+  kafka:
+  nn:
+  dn:
